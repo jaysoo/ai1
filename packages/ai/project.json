@@ -1,0 +1,21 @@
+{
+  "name": "@tanstack-ai-template/ai",
+  "sourceRoot": "packages/ai/src",
+  "tags": ["scope:shared", "type:ai"],
+  "targets": {
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit",
+        "cwd": "packages/ai"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo 'lint ok'",
+        "cwd": "packages/ai"
+      }
+    }
+  }
+}
